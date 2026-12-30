@@ -1,41 +1,41 @@
-# Muy buenas, soy Nacho García
+# Nacho García's portfolio
 
-Soy Ignacio García Hermosell, conocido como Nacho García, y trabajo como El Bichólogo. Llevo más de 20 años trabajando en biología, con trayectoria en consultoría ambiental, investigación, docencia y trabajo autónomo. Ahora ayudo a consultoras, ONG y equipos NatureTech a transformar datos de fauna desordenados en decisiones informadas sobre biodiversidad.
+My name is Nacho García, aka *El Bichólogo*. I have been working as a biologist for more than 20 years. My career path is very eclectic, ranging from academia to environmental consultancy, teaching, freelance work, and back to academia to close the circle. Now I help consultancies, NGOs and NatureTech startups turn their raw, messy data into informed biodiversity decisions and management.
 
-Mi base está en la biodiversidad aplicada y en el MRV, con experiencia en caracterización basal, evaluación de impacto ambiental, seguimiento de fauna, fototrampeo, bioacústica, radiotracking, métricas de biodiversidad y análisis espacial. Trabajo desde España, en español e inglés, y me gusta que cada análisis se pueda explicar, reproducir y defender.
+My focus and expertise are rooted in applied biodiversity and MRV, with experience in baseline characterisation, environmental impact assessment, fauna monitoring, camera trapping, bioacoustics, radio-tracking, biodiversity metrics and spatial analysis. I'm not just a theorist, I'm a hands-on scientist. 
 
-## En qué puedo ayudarte
+I work remotely from Badajoz (Spain), in Spanish and English, and I deeply care about every analysis to be explainable, reproducible and defensible.
 
-**Análisis de datos ecológicos.** Limpio, ordeno y analizo conjuntos de datos de fauna para que dejen de ser hojas caóticas y pasen a responder preguntas concretas.
+## How I can help you
 
-**Seguimiento de biodiversidad con tecnología.** Diseño y analizo seguimientos con fototrampeo, bioacústica y otras fuentes de datos, pensando desde el principio en qué decisión debe tomarse con los resultados.
+**Ecological data analysis.** I can clean, organise and analyse  your fauna datasets to make those chaotic spreadsheets start answering concrete biodiversity questions.
 
-**Métricas de biodiversidad y MRV.** Construyo indicadores, líneas base y sistemas de seguimiento auditables, con métodos transparentes y resultados que se pueden revisar.
+**Tech-enabled biodiversity monitoring.** I design and analyse monitoring with camera trapping, bioacoustics and other data sources, thinking from the start about what decision the results need to support.
 
-El primer paso suele ser una auditoría diagnóstica de datos de 100 €, descontable si el proyecto continúa. Si veo que no encajo, te lo digo con honestidad.
+**Biodiversity metrics and MRV.** I build indicators, baselines and auditable monitoring systems, with transparent methods and results that can be reviewed.
 
-## Casos prácticos
+The first step is usually a €100 diagnostic data audit, deductible if the project continues. If I see I am not the right fit, I will tell you honestly and it will cost nothing to you.
 
-Preparo casos reproducibles con datos sintéticos o abiertos, para que puedas ver cómo trabajo sin usar datos confidenciales de clientes.
+## Practical cases
 
-**Diversidad de Hill y restauración.** ¿Ha funcionado esta restauración? Evalúo una restauración simulada con números de Hill a cobertura común, con esfuerzo desigual y visitas perdidas por meteorología. La riqueza de la zona restaurada sube de 62 a 80 especies observadas, sin alcanzar todavía la referencia madura. Los datos sintéticos tienen verdad conocida, así que puedes comprobar si el método recupera la realidad.
-[Caso Hill en el repositorio portfolio](https://github.com/bichologo/portfolio/tree/main/hill-restauracion)
+I've prepared some study cases with synthetic or open data, so you can see how I work without using confidential client data.
 
-**Distribución de especies con datos abiertos, en preparación.** Trabajo en un mapa de favorabilidad del abejaruco europeo en Extremadura y en otro de la cotorra argentina, una especie invasora, también en Extremadura. En el segundo entreno el modelo en la península y predigo en Extremadura, para vigilar primero donde el ambiente se parece a los lugares donde la especie ya está establecida. Son casos en preparación y solo los publicaré cuando pueda defender cada decisión del método.
-[Repositorio portfolio](https://github.com/bichologo/portfolio)
+**Hill diversity and restoration.** Has this restoration worked? I evaluate a simulated restoration with Hill numbers at common coverage, with unequal effort and visits lost to weather. Richness in the restored area rises from 62 to 80 observed species, without yet reaching the mature reference. The synthetic data have known truth, so you can check whether the method recovers reality.
+[Hill case in the portfolio repository](https://github.com/bichologo/portfolio/tree/main/hill-restauracion)
 
-## Herramientas
+**Species distribution with open data, in preparation.** I am working on a favourability map of the monk parakeet, an invasive species, in Extremadura.
 
-Trabajo sobre todo con R, Python, SQL, QGIS y ArcGIS. Me gusta escribir código claro, comentado y reproducible, porque un resultado que no se puede revisar no sirve para decidir.
+**More cases are coming... Keep an eye here!**
 
-## Contacto
+## Tools
 
-Web, [www.elbichologo.com](https://www.elbichologo.com/)
+I work mainly with R, Python, SQL, QGIS and, very rarely, ArcGIS. I like writing clear, commented and reproducible code, because a result that cannot be reviewed is not useful for decision-making.
 
-LinkedIn, [Nacho García](https://www.linkedin.com/in/nachogarciabiology)
+## Let's talk!
 
-ORCID, [0000-0002-5785-2269](https://orcid.org/0000-0002-5785-2269)
+- Website: [www.elbichologo.com](https://www.elbichologo.com/)
+- LinkedIn: [Nacho García](https://www.linkedin.com/in/nachogarciabiology)
+- ORCID, [0000-0002-5785-2269](https://orcid.org/0000-0002-5785-2269)
+- Email, [contacto@elbichologo.com](mailto:contacto@elbichologo.com)
 
-Correo, [contacto@elbichologo.com](mailto:contacto@elbichologo.com)
-
-Si tu organización necesita a alguien que hable el lenguaje de la naturaleza y el lenguaje de los datos, escríbeme y lo hablamos.
+If you or your organisation needs someone who speaks the language of nature and the language of data, don't hesitate to contact me.
