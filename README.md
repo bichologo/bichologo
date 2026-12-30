@@ -35,7 +35,6 @@ I work mainly with R, Python, SQL, QGIS and, very rarely, ArcGIS. I like writing
 
 - Website: [www.elbichologo.com](https://www.elbichologo.com/)
 - LinkedIn: [Nacho García](https://www.linkedin.com/in/nachogarciabiology)
-- ORCID, [0000-0002-5785-2269](https://orcid.org/0000-0002-5785-2269)
 - Email, [contacto@elbichologo.com](mailto:contacto@elbichologo.com)
 
 If you or your organisation needs someone who speaks the language of nature and the language of data, don't hesitate to contact me.
