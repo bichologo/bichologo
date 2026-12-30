@@ -8,11 +8,9 @@ I work remotely from Badajoz (Spain), in Spanish and English, and I deeply care 
 
 ## How I can help you
 
-**Ecological data analysis.** I can clean, organise and analyse  your fauna datasets to make those chaotic spreadsheets start answering concrete biodiversity questions.
-
-**Tech-enabled biodiversity monitoring.** I design and analyse monitoring with camera trapping, bioacoustics and other data sources, thinking from the start about what decision the results need to support.
-
-**Biodiversity metrics and MRV.** I build indicators, baselines and auditable monitoring systems, with transparent methods and results that can be reviewed.
+- **Ecological data analysis.** I can clean, organise and analyse  your fauna datasets to make those chaotic spreadsheets start answering concrete biodiversity questions.
+- **Tech-enabled biodiversity monitoring.** I design and analyse monitoring with camera trapping, bioacoustics and other data sources, thinking from the start about what decision the results need to support.
+- **Biodiversity metrics and MRV.** I build indicators, baselines and auditable monitoring systems, with transparent methods and results that can be reviewed.
 
 The first step is usually a €100 diagnostic data audit, deductible if the project continues. If I see I am not the right fit, I will tell you honestly and it will cost nothing to you.
 
