@@ -29,7 +29,7 @@ I've prepared some study cases with synthetic or open data, so you can see how I
 
 ## Tools
 
-I work mainly with R, Python, SQL, QGIS and, very rarely, ArcGIS. I like writing clear, commented and reproducible code, because a result that cannot be reviewed is not useful for decision-making.
+I work mainly with R, Python, SQL & QGIS. I like writing clear, commented and reproducible code, because a result that cannot be reviewed is not useful for decision-making.
 
 ## Let's talk!
 
