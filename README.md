@@ -18,7 +18,7 @@ The first step is usually a €100 diagnostic data audit, deductible if the proj
 
 I've prepared some study cases with synthetic or open data, so you can see how I work without using confidential client data.
 
-**Hill diversity and restoration.** Has this restoration worked? I evaluate a simulated restoration with Hill numbers at common coverage, with unequal effort and visits lost to weather. Richness in the restored area rises from 62 to 80 observed species, without yet reaching the mature reference. The synthetic data have known truth, so you can check whether the method recovers reality.
+**[Hill diversity and restoration](https://github.com/bichologo/restoration_hill_numbers).** Has this restoration worked? I evaluate a simulated restoration with Hill numbers at common coverage, with unequal effort and visits lost to weather. Richness in the restored area rises from 62 to 80 observed species, without yet reaching the mature reference. The synthetic data have known truth, so you can check whether the method recovers reality.
 
 **Species distribution with open data, in preparation.** I am working on a favourability map of the monk parakeet, an invasive species, in Extremadura.
 
